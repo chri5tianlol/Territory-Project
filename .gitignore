@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+venv/
+env/
+.env
+
+# YOLO / ML
+runs/
+*.pt
+
+# Datasets / Images
+D_Fire/
+Testing Images/
+wildfire-detection/
+
+# OS generated files
+.DS_Store
+Thumbs.db

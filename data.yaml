@@ -1,0 +1,7 @@
+path: c:/Users/Macintoks/Documents/Territory Project/D_Fire/D-Fire  # dataset root dir (absolute path)
+train: train/images
+test: test/images
+val: test/images  # D-Fire doesn't seem to have separate val, using test for now
+
+nc: 2
+names: ['Smoke', 'Fire']
