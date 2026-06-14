@@ -59,6 +59,10 @@ This will open the web interface in your default browser (usually at `http://loc
 - For details on how the detection engine works (YOLOv8 and HSV masks), see [YOLO_HEURISTICS.md](./YOLO_HEURISTICS.md).
 - For instructions on fine-tuning your own models with the D-Fire dataset, see [TRAINING.md](./TRAINING.md).
 
+## Publication & Data
+All code, datasets, and fine-tuned YOLO models associated with this project have been officially published and are freely available on Zenodo:
+- **Zenodo Repository**: [https://zenodo.org/records/20689047](https://zenodo.org/records/20689047)
+
 ## Acknowledgments
 This project builds upon and utilizes the following open-source resources:
 - **D-Fire Dataset**: The images used for training and testing are sourced from the [D-Fire Dataset](https://github.com/gaia-solutions-on-demand/DFireDataset) by gaia-solutions-on-demand.
